@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "text": "comprar leite",
+    "created_at": "2025-11-18T13:53:36.592943",
+    "due_date": null
+  },
+  {
+    "id": 2,
+    "text": "Teste de lembrete",
+    "created_at": "2025-11-18T13:54:08.574650",
+    "due_date": null
+  },
+  {
+    "id": 3,
+    "text": "terminar os codigos e tambem de acessar o jira, liste os lembretes que tenho",
+    "created_at": "2025-11-18T13:57:48.963479",
+    "due_date": null
+  }
+]
